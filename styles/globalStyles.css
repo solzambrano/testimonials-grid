@@ -25,6 +25,6 @@
   --dark-blue: hsl(219, 29%, 14%);
   --black: hsl(0, 0%, 7%);
 
-  --font-heading: "Fraunces", serif;
-  --font-body: "Montserrat", sans serif;
+  --font-text: "Barlow", serif;
+  --font-body: "Barlow", sans serif;
 }
