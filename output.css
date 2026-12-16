@@ -176,17 +176,8 @@
   .table {
     display: table;
   }
-  .w-48 {
-    width: calc(var(--spacing) * 48);
-  }
-  .w-64 {
-    width: calc(var(--spacing) * 64);
-  }
   .w-80 {
     width: calc(var(--spacing) * 80);
-  }
-  .w-96 {
-    width: calc(var(--spacing) * 96);
   }
   .border-collapse {
     border-collapse: collapse;
@@ -197,6 +188,27 @@
   .border {
     border-style: var(--tw-border-style);
     border-width: 1px;
+  }
+  .bg-\[var\(--black\)\] {
+    background-color: var(--black);
+  }
+  .bg-\[var\(--gray-100\)\] {
+    background-color: var(--gray-100);
+  }
+  .bg-\[var\(--gray-200\)\] {
+    background-color: var(--gray-200);
+  }
+  .bg-\[var\(--grey-200\)\] {
+    background-color: var(--grey-200);
+  }
+  .bg-\[var\(--purple-300\)\] {
+    background-color: var(--purple-300);
+  }
+  .bg-\[var\(--white\)\] {
+    background-color: var(--white);
+  }
+  .text-\[var\(--white\)\] {
+    color: var(--white);
   }
   .underline {
     text-decoration-line: underline;
